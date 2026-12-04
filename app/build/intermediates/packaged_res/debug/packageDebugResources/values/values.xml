@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#F4B942</color>
+    <color name="background">#F7F9F8</color>
+    <color name="error_color">#D9534F</color>
+    <color name="primary">#176B55</color>
+    <color name="primary_dark">#0F4B3B</color>
+    <color name="primary_text">#202B29</color>
+    <color name="score_green">#2A9D8F</color>
+    <color name="score_orange">#F4B942</color>
+    <color name="score_red">#D9534F</color>
+    <color name="secondary">#2A9D8F</color>
+    <color name="secondary_text">#77827E</color>
+    <color name="surface">#FFFFFF</color>
+    <string name="add_landmark_title">Add New Landmark</string>
+    <string name="app_name">Smart Geo-Tagged Landmarks</string>
+    <string name="btn_fetch_gps">Get Current GPS</string>
+    <string name="btn_save_landmark">Save Landmark</string>
+    <string name="clear_filters">Clear Filters</string>
+    <string name="filter_min_score">Min Score</string>
+    <string name="landmark_title_hint">Landmark Title</string>
+    <string name="latitude_hint">Latitude</string>
+    <string name="longitude_hint">Longitude</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_add">Add/View</string>
+    <string name="nav_landmarks">Landmarks</string>
+    <string name="nav_map">Map</string>
+    <string name="select_image">Select Image (Max 2MB)</string>
+    <string name="sort_by_score">Sort by Score</string>
+    <string name="status_completed">Completed</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_pending">Pending</string>
+    <string name="title_search_hint">Search landmarks...</string>
+    <string name="view_details">View Details</string>
+    <string name="visit_now">Visit Now</string>
+    <style name="Theme.SmartLandmarks" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorError">@color/error_color</item>
+    </style>
+</resources>

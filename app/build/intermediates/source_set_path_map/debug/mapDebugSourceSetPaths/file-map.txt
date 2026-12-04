@@ -1,0 +1,52 @@
+com.example.smartlandmarks.app-jetified-lifecycle-viewmodel-ktx-2.7.0-0 C:\Users\borsh\.gradle\caches\8.11.1\transforms\021062c5ed377974e177700d9e20810d\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.example.smartlandmarks.app-jetified-room-ktx-2.6.1-1 C:\Users\borsh\.gradle\caches\8.11.1\transforms\0ec8c57e6ce6014675c624750302cdbb\transformed\jetified-room-ktx-2.6.1\res
+com.example.smartlandmarks.app-appcompat-1.6.1-2 C:\Users\borsh\.gradle\caches\8.11.1\transforms\0f659fcbe3700b51c749cc78f27a620d\transformed\appcompat-1.6.1\res
+com.example.smartlandmarks.app-jetified-fragment-ktx-1.6.2-3 C:\Users\borsh\.gradle\caches\8.11.1\transforms\209e35897bee34f71032f030f4be4f64\transformed\jetified-fragment-ktx-1.6.2\res
+com.example.smartlandmarks.app-work-runtime-ktx-2.9.0-4 C:\Users\borsh\.gradle\caches\8.11.1\transforms\272b5545d05959118cbc0d670ab7cc65\transformed\work-runtime-ktx-2.9.0\res
+com.example.smartlandmarks.app-transition-1.2.0-5 C:\Users\borsh\.gradle\caches\8.11.1\transforms\2a40627340488c9e611050522fe44ab1\transformed\transition-1.2.0\res
+com.example.smartlandmarks.app-jetified-viewpager2-1.1.0-beta02-6 C:\Users\borsh\.gradle\caches\8.11.1\transforms\2efcb1ed736d6c21f5e98806f09f77ab\transformed\jetified-viewpager2-1.1.0-beta02\res
+com.example.smartlandmarks.app-lifecycle-livedata-core-2.7.0-7 C:\Users\borsh\.gradle\caches\8.11.1\transforms\31e4feaedca7daf5c97dadc615d2f42c\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.smartlandmarks.app-constraintlayout-2.1.4-8 C:\Users\borsh\.gradle\caches\8.11.1\transforms\325096d38597ff01f81d442a834838a1\transformed\constraintlayout-2.1.4\res
+com.example.smartlandmarks.app-jetified-appcompat-resources-1.6.1-9 C:\Users\borsh\.gradle\caches\8.11.1\transforms\32b6877bd49369e42b242319bfa77939\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.smartlandmarks.app-jetified-activity-ktx-1.8.2-10 C:\Users\borsh\.gradle\caches\8.11.1\transforms\33f8516b1ffe3106a916203f406dd16c\transformed\jetified-activity-ktx-1.8.2\res
+com.example.smartlandmarks.app-sqlite-framework-2.4.0-11 C:\Users\borsh\.gradle\caches\8.11.1\transforms\4986b327b15c8552a350474536affe4b\transformed\sqlite-framework-2.4.0\res
+com.example.smartlandmarks.app-jetified-lifecycle-livedata-ktx-2.7.0-12 C:\Users\borsh\.gradle\caches\8.11.1\transforms\49cf3c62d2e46c87386ffc1ad6eafed1\transformed\jetified-lifecycle-livedata-ktx-2.7.0\res
+com.example.smartlandmarks.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-13 C:\Users\borsh\.gradle\caches\8.11.1\transforms\4a5798b17a398252b4bb4fed3e081e64\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.smartlandmarks.app-recyclerview-1.3.2-14 C:\Users\borsh\.gradle\caches\8.11.1\transforms\4a6ab688c8560b3d2a4c661208f03b78\transformed\recyclerview-1.3.2\res
+com.example.smartlandmarks.app-jetified-customview-poolingcontainer-1.0.0-15 C:\Users\borsh\.gradle\caches\8.11.1\transforms\4d37aff8a380c46e3d6d9960e649bd58\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.example.smartlandmarks.app-material-1.11.0-16 C:\Users\borsh\.gradle\caches\8.11.1\transforms\5033b64036f0e38653866b16d02f0e85\transformed\material-1.11.0\res
+com.example.smartlandmarks.app-jetified-savedstate-1.2.1-17 C:\Users\borsh\.gradle\caches\8.11.1\transforms\523432e71a243e15e0018c582c830cc7\transformed\jetified-savedstate-1.2.1\res
+com.example.smartlandmarks.app-lifecycle-runtime-2.7.0-18 C:\Users\borsh\.gradle\caches\8.11.1\transforms\55c98344508c5074c88ac0d43d782d7e\transformed\lifecycle-runtime-2.7.0\res
+com.example.smartlandmarks.app-jetified-lifecycle-service-2.7.0-19 C:\Users\borsh\.gradle\caches\8.11.1\transforms\5a7678c5d84c1bcd255665779780802b\transformed\jetified-lifecycle-service-2.7.0\res
+com.example.smartlandmarks.app-lifecycle-viewmodel-2.7.0-20 C:\Users\borsh\.gradle\caches\8.11.1\transforms\61afb84adfdde6ae21b00d7ce2cf0381\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.smartlandmarks.app-jetified-lifecycle-process-2.7.0-21 C:\Users\borsh\.gradle\caches\8.11.1\transforms\691b99d053e69569e56d29917643ddcd\transformed\jetified-lifecycle-process-2.7.0\res
+com.example.smartlandmarks.app-swiperefreshlayout-1.1.0-22 C:\Users\borsh\.gradle\caches\8.11.1\transforms\6ad46b04cf92005fc72e5045fd0f52e3\transformed\swiperefreshlayout-1.1.0\res
+com.example.smartlandmarks.app-room-runtime-2.6.1-23 C:\Users\borsh\.gradle\caches\8.11.1\transforms\7129bf03353c87fa1b7f6f4e3dd478cd\transformed\room-runtime-2.6.1\res
+com.example.smartlandmarks.app-fragment-1.6.2-24 C:\Users\borsh\.gradle\caches\8.11.1\transforms\755ea481df851d851174f1aca76d9774\transformed\fragment-1.6.2\res
+com.example.smartlandmarks.app-lifecycle-livedata-2.7.0-25 C:\Users\borsh\.gradle\caches\8.11.1\transforms\7871a397b43add5de2122f8d79e793f8\transformed\lifecycle-livedata-2.7.0\res
+com.example.smartlandmarks.app-sqlite-2.4.0-26 C:\Users\borsh\.gradle\caches\8.11.1\transforms\815a36185e97597f1e4894e84d2f472e\transformed\sqlite-2.4.0\res
+com.example.smartlandmarks.app-jetified-osmdroid-android-6.1.18-27 C:\Users\borsh\.gradle\caches\8.11.1\transforms\97f078c2e1f8f520bbe99f410e2d7db6\transformed\jetified-osmdroid-android-6.1.18\res
+com.example.smartlandmarks.app-jetified-core-ktx-1.12.0-28 C:\Users\borsh\.gradle\caches\8.11.1\transforms\98d4acd81ade03c6f19c8a91f79693a5\transformed\jetified-core-ktx-1.12.0\res
+com.example.smartlandmarks.app-jetified-annotation-experimental-1.3.0-29 C:\Users\borsh\.gradle\caches\8.11.1\transforms\9e5619bfb65e0c7759a4ff38a83c40f1\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.smartlandmarks.app-jetified-glide-4.16.0-30 C:\Users\borsh\.gradle\caches\8.11.1\transforms\9e568f40d4203b2ea2f46a13fecc41fa\transformed\jetified-glide-4.16.0\res
+com.example.smartlandmarks.app-drawerlayout-1.1.1-31 C:\Users\borsh\.gradle\caches\8.11.1\transforms\a2ca589b46686fdf6248bfe8ea3496e1\transformed\drawerlayout-1.1.1\res
+com.example.smartlandmarks.app-work-runtime-2.9.0-32 C:\Users\borsh\.gradle\caches\8.11.1\transforms\a2f87b7110c88a52845cd41da6e3e7fd\transformed\work-runtime-2.9.0\res
+com.example.smartlandmarks.app-jetified-emoji2-views-helper-1.2.0-33 C:\Users\borsh\.gradle\caches\8.11.1\transforms\a66037742fdcb86afb4369f104ef8ecd\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.smartlandmarks.app-core-1.12.0-34 C:\Users\borsh\.gradle\caches\8.11.1\transforms\aaea275de02cdeefb809613e74236675\transformed\core-1.12.0\res
+com.example.smartlandmarks.app-jetified-savedstate-ktx-1.2.1-35 C:\Users\borsh\.gradle\caches\8.11.1\transforms\bd8857937facd4c2a650faeeb4acc262\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.smartlandmarks.app-coordinatorlayout-1.1.0-36 C:\Users\borsh\.gradle\caches\8.11.1\transforms\c906cb89d8b6f6c13dbc05394a61d736\transformed\coordinatorlayout-1.1.0\res
+com.example.smartlandmarks.app-cardview-1.0.0-37 C:\Users\borsh\.gradle\caches\8.11.1\transforms\d08c5c84b49d22c574ac898fd70f16cc\transformed\cardview-1.0.0\res
+com.example.smartlandmarks.app-jetified-emoji2-1.2.0-38 C:\Users\borsh\.gradle\caches\8.11.1\transforms\dc288a4cb3ae8c377c510a6d14194891\transformed\jetified-emoji2-1.2.0\res
+com.example.smartlandmarks.app-jetified-startup-runtime-1.1.1-39 C:\Users\borsh\.gradle\caches\8.11.1\transforms\dde50faa013031654fa09780d60610a6\transformed\jetified-startup-runtime-1.1.1\res
+com.example.smartlandmarks.app-jetified-activity-1.8.2-40 C:\Users\borsh\.gradle\caches\8.11.1\transforms\e32a42fad14a2efa4782e8997d9364d9\transformed\jetified-activity-1.8.2\res
+com.example.smartlandmarks.app-jetified-profileinstaller-1.3.0-41 C:\Users\borsh\.gradle\caches\8.11.1\transforms\e55380273235b07effd5b279b476efd5\transformed\jetified-profileinstaller-1.3.0\res
+com.example.smartlandmarks.app-jetified-lifecycle-runtime-ktx-2.7.0-42 C:\Users\borsh\.gradle\caches\8.11.1\transforms\e9b0af9ddd9cc18de7875735ce29d6fe\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.example.smartlandmarks.app-core-runtime-2.2.0-43 C:\Users\borsh\.gradle\caches\8.11.1\transforms\ed661294344e9c77518e2cffc668af5d\transformed\core-runtime-2.2.0\res
+com.example.smartlandmarks.app-jetified-lifecycle-livedata-core-ktx-2.7.0-44 C:\Users\borsh\.gradle\caches\8.11.1\transforms\f8c629d95a6affca663faa8679b2316e\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.example.smartlandmarks.app-pngs-45 D:\app development\Geo_Location_Mid\app\build\generated\res\pngs\debug
+com.example.smartlandmarks.app-resValues-46 D:\app development\Geo_Location_Mid\app\build\generated\res\resValues\debug
+com.example.smartlandmarks.app-packageDebugResources-47 D:\app development\Geo_Location_Mid\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.smartlandmarks.app-packageDebugResources-48 D:\app development\Geo_Location_Mid\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.smartlandmarks.app-debug-49 D:\app development\Geo_Location_Mid\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.smartlandmarks.app-debug-50 D:\app development\Geo_Location_Mid\app\src\debug\res
+com.example.smartlandmarks.app-main-51 D:\app development\Geo_Location_Mid\app\src\main\res

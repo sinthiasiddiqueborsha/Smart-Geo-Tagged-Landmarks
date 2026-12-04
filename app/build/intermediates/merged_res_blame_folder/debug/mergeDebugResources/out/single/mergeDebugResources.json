@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\layout_fragment_map.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\layout\\fragment_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\layout_item_visit_record.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\layout\\item_visit_record.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\layout_fragment_add_landmark.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\layout\\fragment_add_landmark.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\layout_item_landmark.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\layout\\item_landmark.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\layout_fragment_activity.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\layout\\fragment_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\layout_fragment_landmarks.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\layout\\fragment_landmarks.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\layout_activity_landmark_detail.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\layout\\activity_landmark_detail.xml"
+    },
+    {
+        "merged": "com.example.smartlandmarks.app-debug-49:/layout_fragment_activity.xml.flat",
+        "source": "com.example.smartlandmarks.app-main-51:/layout/fragment_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-debug-49:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\borsh\\.gradle\\daemon\\8.11.1\\com.example.smartlandmarks.app-main-51:\\xml\\file_paths.xml"
+    }
+]
