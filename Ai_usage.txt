@@ -1,0 +1,54 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: Sinthia Siddique Borsha
+Student ID: 22301041
+Assignment: Midterm
+Date: 04/12/2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+
+[ ] ChatGPT
+[X] Google Gemini
+
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[X] Learning/understanding concepts
+[X] Debugging my code
+[X] Generating code snippets
+[X] Design/styling ideas
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+Briefly describe what you used AI for and how:
+Used AI assistant (Google Gemini) for guidance on structuring MVVM architecture, configuring Retrofit & OkHttp networking with the faculty API endpoints and student key (22301041), setting up OSMDroid map rendering and high-DPI scaling, implementing Room database local caching, and orchestrating WorkManager background job status polling.
+
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+List specific files/sections where AI helped significantly:
+
+File: ApiService.kt Section: REST API endpoints and query parameters configuration
+File: VisitWorker.kt Section: Background coroutine worker for asynchronous job status polling
+File: MapFragment.kt Section: OSMDroid MapView setup, tile source, and marker rendering
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature:  Sinthia
+Date: 04/12/2026
+
+============================================================
